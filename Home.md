@@ -177,7 +177,7 @@ You can download a sample application which regroups the box methods. [Click her
 
 [sampleApp]: https://github.com/Adictiz/iOS-Box-SDK/blob/master/Box-SampleProject-1.0.1.zip?raw=true
 [customization]: https://github.com/Adictiz/iOS-Box-SDK/wiki/Customization
-[customURL]: https://github.com/Adictiz/box-ios-sdk/wiki/Custom-URL
-[archive]: https://github.com/Adictiz/box-ios-sdk/raw/master/Box-IOS-SDK-1.0.1.zip?raw=true "Box iOS SDK archive"
-[BannerView]: https://github.com/Adictiz/box-ios-sdk/wiki/Banner-view
-[ScrollViewBanners]: https://github.com/Adictiz/box-ios-sdk/wiki/Display-the-banners
+[customURL]: https://github.com/Adictiz/iOS-Box-SDK/wiki/Custom-URL
+[archive]: https://github.com/Adictiz/iOS-Box-SDK/raw/master/Box-IOS-SDK-1.0.1.zip?raw=true "Box iOS SDK archive"
+[BannerView]: https://github.com/Adictiz/iOS-Box-SDK/wiki/Banner-view
+[ScrollViewBanners]: https://github.com/Adictiz/iOS-Box-SDK/wiki/Display-the-banners
